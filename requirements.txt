@@ -1,0 +1,17 @@
+# Support Co-Pilot – production dependencies
+# Install: pip install -r requirements.txt
+# For tests: pip install -e ".[dev]" or pip install pytest pytest-asyncio
+
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+langgraph>=0.2.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
+fpdf2>=2.0.0
+chromadb>=0.4.0
+openai>=1.0.0
+langfuse>=2.0.0
+pypdf>=4.0.0
+pytest>=8.0.0
+pytest-asyncio>=0.24.0
